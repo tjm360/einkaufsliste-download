@@ -5,7 +5,7 @@ Netto, Lidl und Norma in deiner Region. Listen lassen sich mit anderen teilen.
 
 ## [⬇ App herunterladen](https://github.com/tjm360/einkaufsliste-download/raw/main/Einkaufsliste.apk)
 
-Version 1.7, etwa 8 MB, ab Android 8
+Version 1.8, etwa 8 MB, ab Android 8
 
 ## Installieren
 
@@ -22,6 +22,12 @@ hat, installiert die neue einmal wie oben beschrieben. Die Listen bleiben erhalt
 
 In der Liste auf das Teilen-Symbol tippen und die Einladung verschicken. Die andere Person tippt in der App im Menü auf
 **Liste beitreten** und fügt die ganze Nachricht ein. Wer die Einladung hat, kann die Liste lesen und ändern.
+
+## Listen für einzelne Märkte
+
+Auf einen Artikel tippen und wählen, wo du ihn kaufen willst, auch in mehreren Märkten. Über der Liste erscheinen dann
+Reiter wie „Lidl“ und „Norma“ mit den passenden Artikeln. **Alles eingekauft** hakt alles in diesem Markt ab. Gekauftes
+verschwindet auch bei den anderen Märkten.
 
 ## Gemeinsam einkaufen
 
@@ -43,4 +49,4 @@ Eine ausführliche Anleitung steht in der App im Menü oben links.
 - Angebote sind ohne Gewähr. Die App steht in keiner Verbindung zu kaufDA oder den genannten Märkten.
 - Postleitzahlen: [GeoNames](https://www.geonames.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bearbeitet.
 
-SHA-256 der APK: `8653fbafe882f29eb46798db728a94879c51bd8ddc0e9b1e3d2311a141ee4c72`
+SHA-256 der APK: `adb1e98bf1c3e315f62362dce8d1caa1fba2507c27ddb00545d78fb83cc34fa4`

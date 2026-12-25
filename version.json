@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7",
-  "size": 8266576,
-  "sha256": "8653fbafe882f29eb46798db728a94879c51bd8ddc0e9b1e3d2311a141ee4c72",
-  "notes": "Neu: In geteilten Listen siehst du jetzt, wer sich um einen Artikel kümmert. Deinen Namen trägst du in den Einstellungen ein."
+  "versionCode": 12,
+  "versionName": "1.8",
+  "size": 8282960,
+  "sha256": "adb1e98bf1c3e315f62362dce8d1caa1fba2507c27ddb00545d78fb83cc34fa4",
+  "notes": "Neu: Eigene Einkaufslisten für jeden Markt. Tippe auf einen Artikel und wähle, wo du ihn kaufen willst."
 }
