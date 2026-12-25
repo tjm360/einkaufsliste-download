@@ -5,7 +5,7 @@ Netto, Lidl und Norma in deiner Region. Listen lassen sich mit anderen teilen.
 
 ## [⬇ App herunterladen](https://github.com/tjm360/einkaufsliste-download/raw/main/Einkaufsliste.apk)
 
-Version 1.6, etwa 8 MB, ab Android 8
+Version 1.6.1, etwa 8 MB, ab Android 8
 
 ## Installieren
 
@@ -15,7 +15,7 @@ Version 1.6, etwa 8 MB, ab Android 8
 4. Auf **Installieren** tippen. Eine Warnung ist möglich, weil die App nicht aus dem Play Store kommt.
 5. Beim ersten Start die Postleitzahl eingeben.
 
-**Updates:** Ab Version 1.6 meldet die App neue Versionen selbst und installiert sie auf Knopfdruck. Wer eine ältere Version
+**Updates:** Die App meldet neue Versionen und öffnet den Download im Browser. Wer eine Version vor 1.6.1
 hat, installiert die neue einmal wie oben beschrieben. Die Listen bleiben erhalten.
 
 ## Listen teilen
@@ -42,4 +42,4 @@ Eine ausführliche Anleitung steht in der App im Menü oben links.
 - Angebote sind ohne Gewähr. Die App steht in keiner Verbindung zu kaufDA oder den genannten Märkten.
 - Postleitzahlen: [GeoNames](https://www.geonames.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bearbeitet.
 
-SHA-256 der APK: `5781f9dc8ca216f6f16686bfbd959e7f02c0b040a8e302179a447b93799daa64`
+SHA-256 der APK: `aaac724f9a98fafd4db4f83684e83991149111709024c39ff8c5a05ec07c4f69`

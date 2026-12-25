@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6",
-  "size": 8267176,
-  "sha256": "5781f9dc8ca216f6f16686bfbd959e7f02c0b040a8e302179a447b93799daa64",
-  "notes": "Neu: Die App meldet neue Versionen und kann sich selbst aktualisieren."
+  "versionCode": 9,
+  "versionName": "1.6.1",
+  "size": 8266580,
+  "sha256": "aaac724f9a98fafd4db4f83684e83991149111709024c39ff8c5a05ec07c4f69",
+  "notes": "Die App meldet neue Versionen. Heruntergeladen werden sie jetzt über den Browser."
 }
