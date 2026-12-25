@@ -5,7 +5,7 @@ Netto, Lidl und Norma in deiner Region. Listen lassen sich mit anderen teilen.
 
 ## [⬇ App herunterladen](https://github.com/tjm360/einkaufsliste-download/raw/main/Einkaufsliste.apk)
 
-Version 1.4, etwa 8 MB, ab Android 8
+Version 1.5, etwa 8 MB, ab Android 8
 
 ## Installieren
 
@@ -19,7 +19,7 @@ Für ein Update die neue Datei genauso installieren. Die Listen bleiben erhalten
 
 ## Listen teilen
 
-In der Liste auf das Teilen-Symbol tippen und die Einladung verschicken. Die andere Person tippt in der App auf
+In der Liste auf das Teilen-Symbol tippen und die Einladung verschicken. Die andere Person tippt in der App im Menü auf
 **Liste beitreten** und fügt die ganze Nachricht ein. Wer die Einladung hat, kann die Liste lesen und ändern.
 
 ## Gemeinsam einkaufen
@@ -29,7 +29,9 @@ In der Liste auf das Teilen-Symbol tippen und die Einladung verschicken. Die and
   antippen gibt ihn wieder frei. Einen roten Artikel kannst du nach einer Rückfrage selbst übernehmen.
 - **Pfeile rechts am Artikel** anfassen und ziehen, um die Reihenfolge zu ändern. Sie gilt für alle.
 
-Dafür brauchen alle Version 1.4. Ältere Versionen gleichen Artikel weiter ab, zeigen aber keine Farben.
+Dafür brauchen alle mindestens Version 1.4. Ältere Versionen gleichen Artikel weiter ab, zeigen aber keine Farben.
+
+Eine ausführliche Anleitung steht in der App im Menü oben links.
 
 ## Gut zu wissen
 
@@ -38,4 +40,4 @@ Dafür brauchen alle Version 1.4. Ältere Versionen gleichen Artikel weiter ab, 
 - Angebote sind ohne Gewähr. Die App steht in keiner Verbindung zu kaufDA oder den genannten Märkten.
 - Postleitzahlen: [GeoNames](https://www.geonames.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bearbeitet.
 
-SHA-256 der APK: `bc97fadbd04af7e1d7de2ed3436a7a0b42619d847c9f514a62c0ad5b70b33f82`
+SHA-256 der APK: `49e68de9c48b5eb4fce419a6433efa1d03aa34dd7e3348172c41c5b881d0219e`
