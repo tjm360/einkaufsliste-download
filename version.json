@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.2",
-  "size": 8266584,
-  "sha256": "26d8652d62142a7ebc8f9e03b2d94ea96c4245d6ea75c29430da67e63a268860",
-  "notes": "Kleine Testversion ohne inhaltliche Änderungen."
+  "versionCode": 11,
+  "versionName": "1.7",
+  "size": 8266576,
+  "sha256": "8653fbafe882f29eb46798db728a94879c51bd8ddc0e9b1e3d2311a141ee4c72",
+  "notes": "Neu: In geteilten Listen siehst du jetzt, wer sich um einen Artikel kümmert. Deinen Namen trägst du in den Einstellungen ein."
 }

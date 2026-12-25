@@ -5,7 +5,7 @@ Netto, Lidl und Norma in deiner Region. Listen lassen sich mit anderen teilen.
 
 ## [⬇ App herunterladen](https://github.com/tjm360/einkaufsliste-download/raw/main/Einkaufsliste.apk)
 
-Version 1.6.2, etwa 8 MB, ab Android 8
+Version 1.7, etwa 8 MB, ab Android 8
 
 ## Installieren
 
@@ -28,6 +28,7 @@ In der Liste auf das Teilen-Symbol tippen und die Einladung verschicken. Die and
 - **Artikel nach links wischen:** Rechts erscheinen Daumen und Löschen.
 - **Daumen hoch** heißt „Ich kümmere mich darum“. Der Artikel wird bei dir grün und bei allen anderen rot. Noch einmal
   antippen gibt ihn wieder frei. Einen roten Artikel kannst du nach einer Rückfrage selbst übernehmen.
+- **Dein Name** ist freiwillig. Gibst du ihn in den Einstellungen an, sehen die anderen, wer sich um einen Artikel kümmert.
 - **Pfeile rechts am Artikel** anfassen und ziehen, um die Reihenfolge zu ändern. Sie gilt für alle.
 
 Dafür brauchen alle mindestens Version 1.4. Ältere Versionen gleichen Artikel weiter ab, zeigen aber keine Farben.
@@ -36,10 +37,10 @@ Eine ausführliche Anleitung steht in der App im Menü oben links.
 
 ## Gut zu wissen
 
-- Listen liegen auf dem Handy. Geteilte Listen liegen zusätzlich im Google Sheet des App-Anbieters, der sie dort lesen kann.
+- Listen liegen auf dem Handy. Geteilte Listen liegen zusätzlich, mit deinem Namen, falls angegeben, im Google Sheet des App-Anbieters, der sie dort lesen kann.
 - Für die Angebotssuche gehen Artikelname, Postleitzahl, Ort und ungefähre Koordinaten an kaufda.de. Norma-Angebote kommen von norma-online.de und gelten bundesweit.
 - Beim Start fragt die App bei GitHub nach, ob es eine neue Version gibt.
 - Angebote sind ohne Gewähr. Die App steht in keiner Verbindung zu kaufDA oder den genannten Märkten.
 - Postleitzahlen: [GeoNames](https://www.geonames.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bearbeitet.
 
-SHA-256 der APK: `26d8652d62142a7ebc8f9e03b2d94ea96c4245d6ea75c29430da67e63a268860`
+SHA-256 der APK: `8653fbafe882f29eb46798db728a94879c51bd8ddc0e9b1e3d2311a141ee4c72`
