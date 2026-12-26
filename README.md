@@ -1,11 +1,11 @@
 # Einkaufsliste für Android
 
 Einkaufslisten zum Abhaken. Die App sucht zu jedem Artikel automatisch aktuelle Angebote bei Kaufland, Aldi, Edeka,
-Netto, Lidl und Norma in deiner Region. Listen lassen sich mit anderen teilen.
+Netto, Lidl, Norma, dm und Rossmann in deiner Region. Listen lassen sich mit anderen teilen.
 
 ## [⬇ App herunterladen](https://github.com/tjm360/einkaufsliste-download/raw/main/Einkaufsliste.apk)
 
-Version 1.8, etwa 8 MB, ab Android 8
+Version 1.9, etwa 8 MB, ab Android 8
 
 ## Installieren
 
@@ -27,11 +27,11 @@ In der Liste auf das Teilen-Symbol tippen und die Einladung verschicken. Die and
 
 Auf einen Artikel tippen und wählen, wo du ihn kaufen willst, auch in mehreren Märkten. Über der Liste erscheinen dann
 Reiter wie „Lidl“ und „Norma“ mit den passenden Artikeln. **Alles eingekauft** hakt alles in diesem Markt ab. Gekauftes
-verschwindet auch bei den anderen Märkten.
+verschwindet auch bei den anderen Märkten. Für dm und Rossmann brauchen in geteilten Listen alle mindestens Version 1.9.
 
 ## Gemeinsam einkaufen
 
-- **Artikel nach links wischen:** Rechts erscheinen Daumen und Löschen.
+- **Artikel nach links wischen:** Rechts erscheinen Daumen, Stift (umbenennen) und Löschen.
 - **Daumen hoch** heißt „Ich kümmere mich darum“. Der Artikel wird bei dir grün und bei allen anderen rot. Noch einmal
   antippen gibt ihn wieder frei. Einen roten Artikel kannst du nach einer Rückfrage selbst übernehmen.
 - **Dein Name** ist freiwillig. Gibst du ihn in den Einstellungen an, sehen die anderen, wer sich um einen Artikel kümmert.
@@ -49,4 +49,4 @@ Eine ausführliche Anleitung steht in der App im Menü oben links.
 - Angebote sind ohne Gewähr. Die App steht in keiner Verbindung zu kaufDA oder den genannten Märkten.
 - Postleitzahlen: [GeoNames](https://www.geonames.org), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bearbeitet.
 
-SHA-256 der APK: `adb1e98bf1c3e315f62362dce8d1caa1fba2507c27ddb00545d78fb83cc34fa4`
+SHA-256 der APK: `77902b31eefbb531ce2e72e46cf00be188cfca84852209733b3cad41f249c0c8`

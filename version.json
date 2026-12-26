@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8",
-  "size": 8282960,
-  "sha256": "adb1e98bf1c3e315f62362dce8d1caa1fba2507c27ddb00545d78fb83cc34fa4",
-  "notes": "Neu: Eigene Einkaufslisten für jeden Markt. Tippe auf einen Artikel und wähle, wo du ihn kaufen willst."
+  "versionCode": 13,
+  "versionName": "1.9",
+  "size": 8299344,
+  "sha256": "77902b31eefbb531ce2e72e46cf00be188cfca84852209733b3cad41f249c0c8",
+  "notes": "Neu: Angebote und Einkaufslisten für dm und Rossmann. Artikel lassen sich nachträglich umbenennen: nach links wischen und auf den Stift tippen."
 }
